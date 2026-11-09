@@ -1,0 +1,12 @@
+pandas
+numpy
+openpyxl
+matplotlib
+pymysql
+sqlalchemy
+python-dotenv
+scikit-learn
+ipywidgets
+openai
+pytest
+jupyter

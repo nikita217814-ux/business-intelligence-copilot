@@ -1,0 +1,32 @@
+date : 2- nov - 26
+phase 1: setup the project
+
+
+#==on powershell
+step1: mkdir business-intelligence-copilot
+cd business-intelligence-copilot
+
+step2: mkdir data, notebooks, src, sql, app, powerbi, tests, reports
+
+step3: create a venv (): python -m venv venv    activate : venv\Scripts\activate    
+ on powershell: (Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& d:\nikita_intership\business-intelligence-copilot\venv\Scripts\Activate.ps1)
+ on bash : source venv/Scripts/activate
+
+step4: create a requirements.txt file  ,then install it : pip install -r requirements.txt
+
+step5: create a  file in src/ database.py where we test the db connectivity
+
+step6: download the online retail.xlsx file and add readme of it :  
+    link : https://archive.ics.uci.edu/dataset/352/online+retail
+
+step 7: we are making gitignore to prevent the imp and unwanted file to go(skip)
+
+step 7: jupyter notebook  (open)  
+
+day 2: 3-nov-26
+
+step1: src/clean.py file create ki  (this file is for cleaning the messy data )   2) run : python src/clean.py
+stel2:create a schema /model of the transaction table  in sql/schema.py 
+step3: open sql and run the sql command the we write on schema.py file
+step4: we write database code to improve and add all the records in the database   2) run : python src/database.py
+step 5: create a analytics.py file  where make  function  db connection, kpi cards,top products,monthly trend, country performance
