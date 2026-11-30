@@ -1,6 +1,9 @@
 import os
 import pymysql
+<<<<<<< HEAD
 import pandas as pd
+=======
+>>>>>>> 6253d18143e86e564418bf9d78e14fdb1005e8cc
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -8,11 +11,16 @@ load_dotenv()
 def get_connection():
     return pymysql.connect(
         host=os.getenv("DB_HOST"),
+<<<<<<< HEAD
+=======
+        port=int(os.getenv("DB_PORT", 3306)),
+>>>>>>> 6253d18143e86e564418bf9d78e14fdb1005e8cc
         user=os.getenv("DB_USER"),
         password=os.getenv("DB_PASSWORD"),
         database=os.getenv("DB_NAME")
     )
 
+<<<<<<< HEAD
 def load_csv_to_mysql(csv_path):
     print("1. Loading CSV into pandas...")
     df = pd.read_csv(csv_path)
@@ -64,3 +72,15 @@ if __name__ == "__main__":
     CLEAN_DATA = os.path.join(BASE_DIR, "data", "clean_transactions.csv")
     
     load_csv_to_mysql(CLEAN_DATA)
+=======
+if __name__ == "__main__":
+    try:
+        conn = get_connection()
+        with conn.cursor() as cur:
+            cur.execute("SELECT VERSION()")
+            version = cur.fetchone()
+            print(f"✅ SUCCESS! Connected to MySQL version: {version[0]}")
+        conn.close()
+    except Exception as e:
+        print(f"❌ ERROR: Could not connect. Details: {e}")
+>>>>>>> 6253d18143e86e564418bf9d78e14fdb1005e8cc
