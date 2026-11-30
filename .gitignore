@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Data (never commit raw data)
+data/*.xlsx
+data/*.csv
+
+# Secrets (never commit your database passwords!)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+#files
+/project description details/ steps.txt
